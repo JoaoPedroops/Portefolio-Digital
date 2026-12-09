@@ -1,4 +1,4 @@
-# Hi there, I'm João! 👋
+# Hi there, I'm João Pedro Milheiro! 👋
 
 ## 👨‍💻 About me
 
@@ -21,6 +21,7 @@ I'm currently transitioning into software development and building my skills thr
 ## 🚀 Current projects
 
 - **Sim Racing World** — Sim racing hardware website.
+- **SQL** – I have a basic structure for a database in SQL.
 - **Digital Portfolio** — My personal portfolio.
 - **Programming Exercises** — Practising programming fundamentals.
 
