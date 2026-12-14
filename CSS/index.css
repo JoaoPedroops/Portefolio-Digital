@@ -11,20 +11,8 @@ nav a {
     margin: 8px;
 }
 
-nav a:hover {
-    color: #ff515b;
-}
 
-.projeto a {
-    margin-top: 25px;
-    color: #ffffff;
-    text-decoration: none;
-    margin: 8px;
-}
 
-.projeto a:hover {
-    color: #ff515b;
-}
 
 body {
     margin: 0;
@@ -113,6 +101,30 @@ footer {
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 0px;
+}
+
+nav a:hover {
+    color: #ff515b;
+}
+
+.projeto a {
+    margin-top: 25px;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.projeto a:hover {
+    color: #ff515b;
+}
+
+.projeto p {
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.projeto strong {
+    color: #ee202b;
 }
 
 #competencias .projeto p {

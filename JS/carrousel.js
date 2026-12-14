@@ -1,5 +1,3 @@
-console.log("JavaScript carregado");
-
 const anterior = document.getElementById("anterior");
 const seguinte = document.getElementById("seguinte");
 
