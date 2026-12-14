@@ -17,9 +17,8 @@ O website inclui a minha apresentação profissional, competências técnicas e 
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap
 - Google Fonts
-
-> Neste momento, o ficheiro JavaScript ainda não está integrado no projeto.
 
 ## Estrutura do projeto
 
@@ -29,6 +28,8 @@ O website inclui a minha apresentação profissional, competências técnicas e 
 |   `-- index.css
 |-- Images/
 |   `-- logo-JM.png
+|-- JS/
+|   `-- carrousel.js     
 |-- index.html
 `-- README.md
 ```
