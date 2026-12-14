@@ -129,6 +129,47 @@ footer {
     padding-bottom: 10px;
 }
 
+.carrossel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.grelha-competencias {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 20px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.grelha-competencias .projeto {
+    flex: 0 0 calc((100% - 40px) / 3);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.carrossel button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.carrossel button:hover {
+    color: #ff515b;
+}   
+
+@media (max-width: 768px) {
+    .grelha-competencias .projeto {
+        flex: 0 0 100%;
+    }
+}
 
 
 

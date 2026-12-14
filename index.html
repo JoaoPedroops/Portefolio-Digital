@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>João Milheiro | MDS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="icon" type="image/png" href="./Images/logo-JM.png?v=3">
+    <script src="./JS/carrousel.js" defer></script>
     <link rel="stylesheet" href="CSS/index.css">
 </head>
 
@@ -45,32 +47,40 @@
             <h2>Competências</h2>
             <h3>Alguns dos conhecimentos que desenvolvi durante a minha formação</h3>
 
-            <div class="text grelha-projetos">
+            <div class="carrossel">
 
-                <section class="projeto">
-                    <h3>HTML</h3>
-                    <p>Estrutura de páginas Web.</p>
-                </section>
+                <button id="anterior" aria-label="Anterior">&#10094;</button>
 
-                <section class="projeto">
-                    <h3>CSS</h3>
-                    <p>Estilos e apresentação de páginas Web.</p>
-                </section>
+                <div class="text grelha-competencias">
 
-                <section class="projeto">
-                    <h3>JavaScript</h3>
-                    <p>Programação e interatividade.</p>
-                </section>
+                    <section class="projeto">
+                        <h3>HTML</h3>
+                        <p>Estrutura de páginas Web.</p>
+                    </section>
 
-                <section class="projeto">
-                    <h3>C</h3>
-                    <p>Fundamentos de programação.</p>
-                </section>
+                    <section class="projeto">
+                        <h3>CSS</h3>
+                        <p>Estilos e apresentação de páginas Web.</p>
+                    </section>
 
-                <section class="projeto">
-                    <h3>SQL</h3>
-                    <p>Consultas a bases de dados.</p>
-                </section>
+                    <section class="projeto">
+                        <h3>JavaScript</h3>
+                        <p>Programação e interatividade.</p>
+                    </section>
+
+                    <section class="projeto">
+                        <h3>C</h3>
+                        <p>Fundamentos de programação.</p>
+                    </section>
+
+                    <section class="projeto">
+                        <h3>SQL</h3>
+                        <p>Consultas a bases de dados.</p>
+                    </section>
+
+                </div>
+
+                <button id="seguinte" aria-label="Seguinte">&#10095;</button>
 
             </div>
         </section>
@@ -125,11 +135,11 @@
                 </section>
 
                 <section class="projeto">
-                    
+
                     <h3>Outros projetos</h3>
                     <p>Espaço reservado para futuros conteúdos.
                     </p>
-                                       
+
                 </section>
 
             </div>
@@ -145,6 +155,9 @@
 
         </p>
     </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

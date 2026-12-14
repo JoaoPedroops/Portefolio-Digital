@@ -42,6 +42,10 @@ Não é necessário instalar dependências.
 
 Também pode executar o projeto com a extensão **Live Server** do Visual Studio Code.
 
+## 🌐 Live Preview
+
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-FF515B?style=for-the-badge&logo=github&logoColor=white)](https://joaopedroops.github.io/Portefolio-Digital/)
+
 ## Autor
 
 **João Pedro Milheiro**
